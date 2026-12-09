@@ -1,0 +1,59 @@
+{
+	"name": "@gridpin/n8n-nodes-gridpin",
+	"version": "0.1.0",
+	"description": "n8n node for offline geocoding with a GridPin server you run yourself: address to point and point to address, no API key",
+	"license": "MIT",
+	"homepage": "https://gridpin.dev/n8n-geocoding",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"geocoding",
+		"reverse-geocoding",
+		"offline",
+		"gridpin"
+	],
+	"author": {
+		"name": "GridPin",
+		"email": "contact@gridpin.dev"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/gridpin/n8n-nodes-gridpin.git"
+	},
+	"bugs": {
+		"url": "https://github.com/gridpin/n8n-nodes-gridpin/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease",
+		"test": "n8n-node build && node --test test/*.test.mjs"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"!dist/**/*.map"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [],
+		"nodes": [
+			"dist/nodes/GridPin/GridPin.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

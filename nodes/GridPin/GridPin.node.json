@@ -1,0 +1,13 @@
+{
+	"node": "@gridpin/n8n-nodes-gridpin.gridPin",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Utility"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/gridpin/n8n-nodes-gridpin?tab=readme-ov-file"
+			}
+		]
+	}
+}
